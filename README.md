@@ -30,69 +30,16 @@ npm run start --username="username"
 Navigate to:
 
 ```
-http://localhost:4200/
+https://localhost:4200/
 ```
 
 The application will automatically reload if you change any source files.
 
 ---
 
-## Code Scaffolding
 
-Run the following command to generate a new component:
-
-```bash
-ng generate component component-name
-```
-
-You can also generate other Angular artifacts using:
-
-```bash
-ng generate directive|pipe|service|class|guard|interface|enum|module
-```
-
----
-
-## Build
 
 Run the following command to build the project:
 
 ```bash
 ng build
-```
-
-The build artifacts will be stored in the `dist/` directory.
-
----
-
-## Running Unit Tests
-
-Run the following command to execute unit tests via **Karma**:
-
-```bash
-ng test
-```
-
----
-
-## Running End-to-End Tests
-
-Run the following command to execute end-to-end tests:
-
-```bash
-ng e2e
-```
-
-To use this command, you must first add a package that implements end-to-end testing capabilities.
-
----
-
-## Further Help
-
-To get more help with Angular CLI, run:
-
-```bash
-ng help
-```
-
-Or visit the **[Angular CLI Overview and Command Reference](https://angular.io/cli)** page.
